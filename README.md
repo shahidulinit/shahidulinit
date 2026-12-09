@@ -27,7 +27,6 @@ I am a first-year Computer Science student at Bangladesh Army International Univ
 A classroom support website developed as a **team project for BAIUST CSE Spring Fest '26**, where the team placed **Top 6 in the junior category**. It includes an AI-assisted syllabus summarizer and an organized study guide. My contributions included work on the syllabus summarizer and managing the Firebase backend and GitHub Pages hosting. The project was built with AI assistance.
 
 **Technologies used:** `HTML` · `CSS` · `React` · `TypeScript` · `Tailwind CSS` · `Firebase` · `GitHub Pages`  
-[View the live project](https://shahidulinit.github.io/AntiKuddusProtocol/)
 
 ### [Guess The Number](https://github.com/shahidulinit/GuessTheNumber)
 
